@@ -2,9 +2,9 @@
   New unique reverb plugin for Producers, shoegazers, ambience lovers, and sound designers with the goal of full customizable control over your sound.
 
   VST3 and Standalone for right now.
-  Built with JUCE/C++ using limited ai assistance, only using the Claude copilot installed with VSCode to help with some   things I haven't learned how to do yet.
+  Built with JUCE/C++ using limited ai assistance, only using the Claude copilot installed with VSCode to help with some things I haven't learned how to do yet.
   
-  Nine modes: Sugar Convolver, Sugar Reverse, Gated, Hall, Plate, Reverse, Room, Shimmer, and Spring.
+  Ten modes: Sugar Convolver, Sugar Reverse, Everbloom, Gated, Hall, Plate, Reverse, Room, Shimmer, and Spring.
   <img width="1297" height="859" alt="image" src="https://github.com/user-attachments/assets/41ead148-7971-4469-8f2c-57d67e417677" />
   <img width="1297" height="859" alt="image" src="https://github.com/user-attachments/assets/829ab57d-712d-41a5-9e61-13496a4a3150" />
 
